@@ -74,35 +74,19 @@ export default function App() {
   return (
     <div className="min-h-screen bg-[#030305] bg-shift text-slate-100">
       <div className="pointer-events-none fixed inset-0 bg-[radial-gradient(circle_at_top_left,_rgba(124,92,255,0.18),_transparent_30%),radial-gradient(circle_at_top_right,_rgba(0,200,255,0.12),_transparent_20%)]" />
+      <nav data-animate data-animate-delay="100" className="tilt-header sticky top-0 z-50 w-full border-b border-white/10 bg-slate-950/40 px-6 py-4 backdrop-blur-xl shadow-soft">
+        <div className="mx-auto max-w-7xl flex items-center justify-center">
+          <span className="text-sm font-semibold uppercase tracking-[0.35em] text-slate-300">Portfolio</span>
+        </div>
+      </nav>
       <div className="relative mx-auto max-w-7xl px-6 py-8 sm:px-8 lg:px-10">
-        <nav data-animate data-animate-delay="100" className="tilt-header mb-8 flex flex-col gap-4 rounded-full border border-white/10 bg-slate-950/30 px-6 py-4 backdrop-blur-xl shadow-soft md:flex-row md:items-center md:justify-between">
-          <div className="flex items-center gap-3">
-            <img src={profileImage} alt="Anupam profile" className="h-11 w-11 rounded-full object-cover shadow-inner shadow-white/5" />
-            <span className="text-xs uppercase tracking-[0.35em] text-slate-400">Anupam</span>
-          </div>
-
-          <div className="flex flex-wrap items-center gap-5 text-sm text-slate-300 md:gap-8">
-            <a href="#home" className="transition hover:text-white">Home</a>
-            <a href="#services" className="transition hover:text-white">Services</a>
-            <a href="#about" className="transition hover:text-white">About</a>
-            <a href="#skills" className="transition hover:text-white">Skills</a>
-            <a href="#projects" className="transition hover:text-white">Projects</a>
-          </div>
-
-          <a
-            href="#contact"
-            className="inline-flex items-center justify-center rounded-full border border-white/10 bg-white/5 px-5 py-3 text-sm font-semibold text-slate-100 transition hover:-translate-y-0.5 hover:border-white/20 hover:bg-white/10"
-          >
-            Let&apos;s Talk
-          </a>
-        </nav>
-
         <section id="home" data-animate className="grid gap-12 lg:grid-cols-[1.2fr_0.8fr] lg:items-center">
+
           <div className="space-y-8">
             <div className="space-y-4">
               <p className="text-xs uppercase tracking-[0.55em] text-slate-400">I am</p>
               <h1 className="max-w-2xl text-6xl font-semibold leading-[0.95] text-white sm:text-7xl">
-                Anupam
+                Anupam.B
                 <span className="block text-[#7c5cff]">Aspiring AI Engineer</span>
               </h1>
               <p className="max-w-xl text-lg leading-8 text-slate-300 sm:text-xl">
@@ -126,18 +110,9 @@ export default function App() {
             </div>
           </div>
 
-          <div className="relative overflow-hidden rounded-[2.5rem] border border-white/10 bg-slate-950/70 p-8 shadow-soft backdrop-blur-xl float-card">
-            <div className="absolute -right-20 top-12 h-64 w-64 rounded-full bg-[#7c5cff]/20 blur-3xl" />
-            <div className="absolute left-10 bottom-10 h-52 w-52 rounded-full bg-[#00c8ff]/15 blur-3xl" />
-            <div className="relative flex min-h-[540px] flex-col items-center justify-center gap-6 rounded-[2rem] border border-white/10 bg-slate-950/80 p-8 text-center">
-              <div className="relative h-64 w-64 overflow-hidden rounded-full border border-white/10 bg-white/5">
-                <img src={profileImage} alt="Anupam profile" className="h-full w-full object-cover" />
-              </div>
-              <div className="space-y-3">
-                <p className="text-xs uppercase tracking-[0.35em] text-slate-400">Portfolio</p>
-                <h2 className="text-3xl font-semibold text-white">Digital creativity & AI design</h2>
-              </div>
-            </div>
+          <div className="float-card">
+            <img src={profileImage} alt="Anupam.B profile" className="border border-white/10" />
+            <p className="mt-4 text-center text-sm font-semibold text-white">Anupam.B</p>
           </div>
         </section>
 
@@ -159,7 +134,7 @@ export default function App() {
         <section id="about" data-animate data-animate-delay="200" className="section-split grid gap-10 pt-16 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
           <div className="space-y-6">
             <p className="text-xs uppercase tracking-[0.45em] text-slate-400">About Me</p>
-            <h2 className="text-4xl font-semibold text-white sm:text-5xl">I’m a Computer Science student building elegant AI-driven products.</h2>
+            <h2 className="text-4xl font-semibold text-white sm:text-5xl">I'm Anupam.B, a Computer Science student building elegant AI-driven products.</h2>
             <p className="max-w-2xl text-base leading-8 text-slate-300">
               I focus on blending technical expertise, creativity, and user-centered thinking. My experience spans AI fundamentals, frontend engineering, product planning, and digital storytelling.
             </p>
